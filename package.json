@@ -1,0 +1,53 @@
+{
+  "name": "korean-email-validator",
+  "version": "1.0.0",
+  "description": "이메일 주소의 유효성과 위험도를 검사하는 Node.js 라이브러리 | Validate email addresses and score their risk, single or in batch.",
+  "keywords": [
+    "korean",
+    "korea",
+    "email-validator",
+    "email-verification",
+    "disposable-email",
+    "이메일검증",
+    "이메일유효성",
+    "이메일위험도",
+    "가입검증",
+    "일회용이메일",
+    "스팸가입방지",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/check_email_valid?utm_source=npm&utm_medium=lib&utm_campaign=korean-email-validator",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-email-validator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-email-validator/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
