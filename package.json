@@ -1,6 +1,6 @@
 {
   "name": "korean-email-validator",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "이메일 주소의 유효성과 위험도를 검사하는 Node.js 라이브러리 | Validate email addresses and score their risk, single or in batch.",
   "keywords": [
     "korean",
